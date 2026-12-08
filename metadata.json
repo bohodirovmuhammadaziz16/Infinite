@@ -1,0 +1,6 @@
+{
+  "name": "The Infinite Door — Bohodirov Muhammadaziz",
+  "description": "Bohodirov Muhammadazizning interaktiv 3D veb-portfoliosi. Har bir eshik ortida yangi imkoniyat, ko'nikmalar, 18 ta loyiha va dasturlash yo'li.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
